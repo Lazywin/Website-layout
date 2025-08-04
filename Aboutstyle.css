@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #333;
+    color: #fff;   
+    padding: 100px 0;
+    text-align: center;
+}
+
+nav {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+
+    a {
+        color: #fff;
+        text-decoration: none;
+        padding: 0 20px;
+    }
+}
+
+main {
+    padding: 50px;
+    height: 450px;
+
+    .main-container {
+        background-color: #ccc;
+        padding: 30px;
+
+        .main-title {
+            text-decoration: underline;
+        }
+
+        .main-info {
+            margin: 20px 0;
+        }
+
+        .main-btn {
+            background-color: #111;
+            padding: 10px;
+            /* margin: 100px 0 0; */
+            /* ใช้ margin ไม่มีผลเพราะ ตอนนี้ display เป็นค่าเริ่มต้น คือ inline element จึงต้องเปลี่ยน display ดังนี้ */
+            display: inline-block;
+            color: #fff;
+            text-decoration: none;
+        }
+    }
+}
+
+footer {
+    background-color: #111;
+    padding: 20px;
+    color: #fff;
+    text-align: center;
+}
